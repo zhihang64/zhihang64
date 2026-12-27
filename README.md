@@ -38,7 +38,7 @@
 
 ## 🚀 核心项目
 
-### 1. Mini AI Gateway · 轻量级 AI & MCP 统一治理网关
+### 1. [Mini AI Gateway](https://github.com/zhihang64/mini-ai-gateway) · 轻量级 AI & MCP 统一治理网关
 > `Java 21` · `Spring Boot 3` · `WebClient SSE` · `Redis + Lua` · `Kafka` · `MySQL 8` · `Docker`
 
 参考 Higress / LiteLLM / Langfuse 设计的轻量级生产原型，聚焦高并发网关治理与 Agent 工具安全代理：
@@ -47,7 +47,7 @@
 - **MCP 安全与护栏**：JSON-RPC 2.0 工具代理，内置白名单鉴权、DNS 级 SSRF 防护、单会话防 Agent 死循环熔断，以及 Prompt 注入检测与 PII 跨分片可逆脱敏。
 - **异步观测与实测指标**：Kafka 异步批量落盘 Trace/TTFT/Token（67 项自动化测试全绿）；40 并发本地压测 Kafka 异步 `339.97 TPS`（较同步写库 P99 尾延迟下降 14%），缓存命中 `797.58 TPS`，100 万行日志表联合索引优化 `283ms → 0.365ms`（775x）。
 
-### 2. Workflow Engine · 可配置的 DAG 任务编排引擎
+### 2. [Workflow Engine](https://github.com/zhihang64/workflow-engine) · 可配置的 DAG 任务编排引擎
 > `Java 21` · `Spring Boot 4` · `MyBatis-Plus` · `MySQL` · `Hexagonal Architecture`
 
 基于拓扑排序的通用任务调度内核，将业务流程抽象为可配置 DAG，AI 调用作为可插拔节点接入：
